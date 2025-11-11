@@ -1,15 +1,4 @@
 # ochev-bot
 
-To install dependencies:
+![очев](https://github.com/user-attachments/assets/747c0947-5d15-4295-8108-35f4d1f20f18)
 
-```bash
-bun install
-```
-
-To run:
-
-```bash
-bun run index.ts
-```
-
-This project was created using `bun init` in bun v1.2.15. [Bun](https://bun.sh) is a fast all-in-one JavaScript runtime.
